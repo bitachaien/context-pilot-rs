@@ -196,3 +196,4 @@ We use GitHub Actions for CI/CD:
 - **Build workflow**: Builds on Linux, macOS, and Windows
 
 See [.github/workflows/README.md](.github/workflows/README.md) for details.
+# context-pilot-rs
